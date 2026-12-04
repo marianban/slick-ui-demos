@@ -4,7 +4,7 @@
   "description": "",
   "scripts": {
     "start": "npx serve .",
-    "build": "parcel build index.html --no-minify"
+    "build": "parcel build index.html --public-url ./"
   },
   "author": "Marian Ban",
   "license": "MIT",

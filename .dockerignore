@@ -1,0 +1,16 @@
+.git
+.vscode
+**/.DS_Store
+**/.env*
+**/.npmrc
+**/node_modules
+**/.npm
+**/.cache
+**/.parcel-cache
+**/.vite
+**/coverage
+**/dist
+**/build
+**/*.log
+/*.gif
+/*.png

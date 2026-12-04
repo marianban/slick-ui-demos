@@ -4,12 +4,15 @@
   "description": "",
   "scripts": {
     "start": "parcel index.html",
-    "build": "parcel build index.html"
+    "build": "parcel build index.html --public-url ./"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
     "parcel": "^2.15.1",
     "sass": "^1.89.0"
+  },
+  "devDependencies": {
+    "@parcel/transformer-sass": "2.15.1"
   }
 }

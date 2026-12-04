@@ -11,7 +11,7 @@ export class ShipModel {
   addToScene() {
     const gltfLoader = new GLTFLoader();
     gltfLoader.load(
-      '/assets/space_ship_wg-02/scene.gltf',
+      './assets/space_ship_wg-02/scene.gltf',
       (gltf) => {
         const ship = gltf.scene.children[0];
         const scalar = 70;

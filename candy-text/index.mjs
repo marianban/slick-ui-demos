@@ -7,9 +7,7 @@ const sketch = function (p) {
   let deletedLetters = new Set();
 
   p.preload = () => {
-    font = p.loadFont(
-      'https://closure.vps.wbsprt.com/files/candytext/HachiMaruPop-Regular_wkxluv.ttf'
-    );
+    font = p.loadFont(new URL('./HachiMaruPop-Regular.ttf', import.meta.url).href);
   };
 
   p.setup = () => {

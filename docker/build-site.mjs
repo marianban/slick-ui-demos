@@ -5,7 +5,7 @@ import { join, resolve } from 'node:path';
 const [destination] = process.argv.slice(2);
 const site = resolve(destination);
 const staticDemos = {
-  'candy-text': ['index.html', 'styles.css', 'index.mjs', 'p5.func.js', 'HachiMaruPop-Regular.ttf'],
+  'candy-text': ['index.html', 'styles.css', 'index.mjs', 'p5.func.js', 'HachiMaruPop-Regular.ttf', 'HachiMaruPop-OFL.txt'],
   'flow-field': ['index.html', 'styles.css', 'index.mjs', 'framework.mjs'],
   'underwater-button-effect': ['index.html', 'styles.css', 'script.js'],
 };

@@ -11,8 +11,6 @@ const ASTEROID_MAX_POINTS = 15;
 
 let asteroidBg;
 let bgPadding = ASTEROID_MAX_SIZE * 3;
-let bgWidth = 1920 - bgPadding;
-let bgHeight = 1080 - bgPadding;
 let thrustImg = null;
 let spaceShip;
 
@@ -89,8 +87,8 @@ class Asteroid {
     this.radiuses = Array.from({ length: this.npoints + 1 }).map(() =>
       random(this.size - offset, this.size)
     );
-    this.bgXOffset = random(0, bgWidth);
-    this.bgYOffset = random(0, bgHeight);
+    this.bgXOffset = random(0, asteroidBg.width - bgPadding);
+    this.bgYOffset = random(0, asteroidBg.height - bgPadding);
     this.wasHit = false;
   }
 
@@ -110,7 +108,7 @@ class Asteroid {
       0,
       0,
       this.radiuses,
-      this.XOffset,
+      this.bgXOffset,
       this.bgYOffset,
       this.wasHit
     );
@@ -527,12 +525,9 @@ let gameScore;
 let $gameScore = null;
 
 function preload() {
-  asteroidBg = loadImage(
-    'https://closure.vps.wbsprt.com/files/asteroids/asteroids-bg_p4dfyc-optimized_oidd13.jpg'
-  );
-  // https://free3d.com/3d-model/low-poly-spaceship-37605.html
+  asteroidBg = loadImage(document.getElementById('asteroid-texture').href);
   spaceShip = loadModel(
-    'https://closure.vps.wbsprt.com/files/asteroids/SpaceShip_x7aymb.obj',
+    document.getElementById('spaceship-model').href,
     true
   );
 }

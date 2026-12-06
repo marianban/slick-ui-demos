@@ -46,7 +46,7 @@ body {
 @font-face {
   font-family: 'Pixels';
   /* https://www.dafont.com/astro-armada.font */
-  src: url('https://closure.vps.wbsprt.com/files/asteroids/astroarmadatwo_z5py2m.ttf');
+  src: url('./assets/astroarmadatwo.ttf');
 }
 
 html {
@@ -76,9 +76,9 @@ canvas {
   right: 0;
   bottom: 0;
   /*
-  <span>Photo by <a href="https://unsplash.com/@kaip?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Kai Pilger</a> on <a href="https://unsplash.com/s/photos/space?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a></span>
+  <span>Photo by <a href="https://unsplash.com/@kaip?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Kai Pilger</a> on <a href="https://unsplash.com/photos/the-night-sky-is-filled-with-stars-Ef6iL87-vOA">Unsplash</a></span>
   */
-  background: url('https://closure.vps.wbsprt.com/files/asteroids/asteroids-bg-space-opt_kail1k.jpg');
+  background: url('./assets/space-background.jpg');
   background-position: center;
   background-size: 80% 80%;
   /*background-blend-mode: screen;*/
@@ -122,8 +122,8 @@ canvas {
   bottom: 0;
   width: 4155px;
   height: 100vh;
-  /* stars background credit://css-tricks.com/examples/StarryNightCSS3/ */
-  background: url('https://closure.vps.wbsprt.com/files/asteroids/midground_rzfzvc.png')
+  /* Star layers: https://css-tricks.com/examples/StarryNightCSS3/css/style.css */
+  background: url('./assets/midground.png')
     repeat 20% 20%;
   pointer-events: none;
   animation-duration: 90s;
@@ -136,7 +136,7 @@ canvas {
   right: 0;
   bottom: 0;
   width: 4155px;
-  background: url('https://closure.vps.wbsprt.com/files/asteroids/foreground_bynyta.png')
+  background: url('./assets/foreground.png')
     repeat 20% 20%;
   animation-duration: 30s;
 }

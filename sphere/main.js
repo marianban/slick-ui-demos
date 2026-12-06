@@ -45,14 +45,9 @@ function init() {
   /**
    * Textures
    */
-  const urls = [
-    'https://closure.vps.wbsprt.com/files/spherecolorful/bg3/px.jpg',
-    'https://closure.vps.wbsprt.com/files/spherecolorful/bg3/nx.jpg',
-    'https://closure.vps.wbsprt.com/files/spherecolorful/bg3/py.jpg',
-    'https://closure.vps.wbsprt.com/files/spherecolorful/bg3/ny.jpg',
-    'https://closure.vps.wbsprt.com/files/spherecolorful/bg3/pz.jpg',
-    'https://closure.vps.wbsprt.com/files/spherecolorful/bg3/nz.jpg',
-  ];
+  const urls = ['px', 'nx', 'py', 'ny', 'pz', 'nz'].map(
+    (face) => `${import.meta.env.BASE_URL}bg3/${face}.png`
+  );
   const cubeTextureLoader = new THREE.CubeTextureLoader();
   const background = cubeTextureLoader.load(urls);
   scene.background = background;

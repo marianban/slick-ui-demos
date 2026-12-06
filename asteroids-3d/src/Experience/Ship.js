@@ -14,13 +14,11 @@ export class Ship {
 
     this.group = new THREE.Group();
 
-    //this.location.z = 200;
-
-    // this.shipModel = new ShipModel(
-    //   { ...this.experience, scene: this.group },
-    //   this.location
-    // );
-    // this.shipModel.addToScene();
+    this.shipModel = new ShipModel(
+      { ...this.experience, scene: this.group },
+      this.location
+    );
+    this.shipModel.addToScene();
 
     this.shield = new Shield(
       { ...this.experience, scene: this.group },
